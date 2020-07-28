@@ -2,4 +2,9 @@ AISYAH FAUSNIA PUTRI / 1800016134 - TEKWEB LANJUT C - PRAKTIKUM TEKWEB LANJUT D
 
 Pertama, kita harus menyalakan xampp terlebih dahulu
 
+![image](https://user-images.githubusercontent.com/62318719/88739395-4b75e480-d0ef-11ea-92b0-ee925749f949.png)
+
+
+Kemudian, saya akan menunjukkan coodingan saya pada material : ng add @angular/material 4.AppModule.ts
+
 
