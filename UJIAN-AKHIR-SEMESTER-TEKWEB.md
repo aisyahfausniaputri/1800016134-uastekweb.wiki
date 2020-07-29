@@ -12,6 +12,12 @@ Kemudian, saya akan menunjukkan coodingan saya pada material : ng add @angular/m
 
 AppComponent.html ( MENGATUR ROUTER)
 
+![image](https://user-images.githubusercontent.com/62318719/88741218-f092bc00-d0f3-11ea-95f9-76948db6a88c.png)
+
+ Coding pada login sekaligus pengaturan untuk routing dan CSS dan hanya bisa login sesuai nama yang ada di coding
+
+
+
 
 
 
