@@ -7,4 +7,11 @@ Pertama, kita harus menyalakan xampp terlebih dahulu
 
 Kemudian, saya akan menunjukkan coodingan saya pada material : ng add @angular/material 4.AppModule.ts
 
+![image](https://user-images.githubusercontent.com/62318719/88739643-e242a100-d0ef-11ea-85d3-db174379b2dc.png)
+
+
+AppComponent.html ( MENGATUR ROUTER)
+
+
+
 
